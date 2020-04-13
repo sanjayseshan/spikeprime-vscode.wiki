@@ -159,6 +159,13 @@ hub.port.A.motor.brake()
 `p.run_for_time(200,40,-40)`
 
 ***
+Motor encoder:
+
+`hub.port.A.device.get()` --> returns and integer array with [0,relative position,absolute position,0].
+
+The relative position resets whenever you reboot the robot or reset it programmatically. The value ranges from -infinity to infinity. The absolute position is based of the tick mark on the motor axle whole and is from -180 to 180. Both are in degrees.
+
+***
 Color sensor:
 
 `hub.port.F.device.get()` --> returns integer array [reflected light, color id]; color id can be type None
