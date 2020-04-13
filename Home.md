@@ -2,7 +2,7 @@
 
 This extension for VS Code will allow you to easily program the SPIKE PRIME in a micropython environment. 
 
-This tool was created by Sanjay Seshan for http://primeLessons.org. If there are any errors or you need additional help, please do not hesitate to open and issue on this GitHub repository.
+This tool was created by Sanjay Seshan for http://www.primelessons.org. If there are any errors or you need additional help, please do not hesitate to open and issue on this GitHub repository.
 
 ## Features
 
