@@ -10,10 +10,10 @@ The avaliable commands are: "Upload to SPIKE PRIME", "List SPIKE PRIME files", "
 
 ## Programming
 
-See the Hub API on the right.
+See the Hub API link in the page navigation panel.
 
 Here are some sample code: https://github.com/sanjayseshan/spikeprime-samples
 
 ## Installation
 
-See the install instructions per operating system on the
+See the install instructions for your operating system in the page navigation panel.
