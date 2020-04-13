@@ -144,9 +144,9 @@ hub.port.A.motor.brake()
 
 * `hub.port.A.motor.pwm(100)`--> set raw pwm control
 
-* `hub.port.A.motor.run_at_speed(speed = 50, max_power = 100, acceleration = 100, deceleration = 100, stall = False)` --> just run at a speed until stopped
+* `hub.port.A.motor.run_at_speed(speed = 50, max_power = 100, acceleration = 100, deceleration = 100, stall = False)` --> just run at a speed until stopped. If it does not work, try removing the XXX= (i.e. remove speed=, max_power=....)
 
-* `hub.port.A.motor.run_for_degrees(degrees = 90, speed = 50)` --> run for degrees
+* `hub.port.A.motor.run_for_degrees(90, 50)` --> run for degrees,speed (-100-100)
 * `hub.port.A.motor.run_to_position(90, 50)` (takes in degrees, speed) appears to have the same effect as run_for_degrees
 * `hub.port.A.motor.default()` (?)
 * `hub.port.A.motor.run_for_time(100, 50)` --> run for time (ms),speed
