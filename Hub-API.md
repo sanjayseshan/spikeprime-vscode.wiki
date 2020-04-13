@@ -1,4 +1,7 @@
 # Hub API
+
+Everything here is from guesswork and playing around with the micropython environment's help() command over the console. You can access the console via putty or on Linux with `screen /dev/ttyACM0`. The baud rate is 115200 if needed.
+
 **`import hub`**
 
 ***
