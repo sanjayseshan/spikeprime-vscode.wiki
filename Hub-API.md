@@ -30,10 +30,10 @@ COMMAND can be:
 ***
 
 hub.motion
-* `hub.motion.accelerometer()` --> integer?
-* `hub.motion.gyroscope()` --> integer?
-* `hub.motion.position()` --> integer?
-* `hub.motion.orientation()` --> string?
+* `hub.motion.accelerometer()` --> tuple with (x,y,z) axis
+* `hub.motion.gyroscope()` --> tuple with (x,y,z) axis in degrees
+* `hub.motion.position()` --> tuple with (x,y,z) axis in degrees --> seems similar to gyroscope but not the same values?
+* `hub.motion.orientation()` --> string with gesture
 * `hub.motion.callback(XXX)` --> ?
 * `hub.motion.gesture('GESTURE')` --> boolean --> is currently GESTURE
 * `hub.motion.was_gesture('GESTURE')` --> boolean --> was GESTURE since last call
@@ -112,9 +112,9 @@ Displaying images:
 
 You can define images:
 
-`image = hub.Image("90009\n09090\n00900\n09090\n90009")`
+`image = hub.Image("90004\n06090\n00900\n09090\n90009")`
 
-The \n are separators by line. Each number is for each block on the screen.
+The \n are separators by line. Each number is for each pixel/block on the screen. Each number, 0-9, represents the brightness of that pixel.
 
 ***
 
@@ -128,7 +128,7 @@ hub.led(3) # blue   (colors 0 - 10)
 hub.led
 for i in range(11):
     hub.led(i)
-    utime.sleep(1)
+    time.sleep(1)
 ~~~
 
 ***
@@ -144,21 +144,20 @@ hub.port.A.motor.float()
 hub.port.A.motor.brake()
 ~~~
 
-`hub.port.A.motor.get()` --> get encoder? seems to only return [0]
+* `hub.port.A.motor.pwm(100)`--> set raw pwm control
 
+* `hub.port.A.motor.run_at_speed(speed = 50, max_power = 100, acceleration = 100, deceleration = 100, stall = False)` --> just run at a speed until stopped
 
-`hub.port.A.motor.pwm(100)`--> set raw pwm control
+* `hub.port.A.motor.run_for_degrees(degrees = 90, speed = 50)` --> run for degrees
+* `hub.port.A.motor.run_to_position(90, 50)` (takes in degrees, speed) appears to have the same effect as run_for_degrees
+* `hub.port.A.motor.default()` (?)
+* `hub.port.A.motor.run_for_time(100, 50)` --> run for time (ms),speed
 
-`hub.port.A.motor.run_at_speed(speed = 50, max_power = 100, acceleration = 100, deceleration = 100, stall = False)` --> just run at a speed until stopped
-
-
-`hub.port.A.motor.run_for_degrees(degrees = 90, speed = 50)` --> run for degrees
-`hub.port.A.motor.run_to_position(90, 50)` (takes in degrees, speed) appears to have the same effect as run_for_degrees
-`hub.port.A.motor.default()` (?)
-`hub.port.A.motor.run_for_time(100, 50)` --> run for time (ms),speed
-
-`p = hub.port.A.motor.pair(hub.port.B.motor)` --> synchronize two motors
-`p.run_for_time(200,40,-40)`
+Synchronize two motors:
+~~~
+p = hub.port.A.motor.pair(hub.port.B.motor)
+p.run_for_time(200,40,-40)
+~~~
 
 ***
 Motor encoder:
