@@ -28,5 +28,5 @@ def setup(rpc, system):
   return vm
 ~~~
 
-* Use printsp(string) to print as it will help VS Code extrapolate the text from the serial messages. Use the Start SPIKE PRIME Program in VS Code to view print outs. Ctrl-C in the terminal will kill the serial port viewer, but not the program itself - use the brick buttons for that.
+* Use printsp(string) to print as it will help VS Code extrapolate the text from the serial messages. Use the Start SPIKE PRIME Program in VS Code to view print outs. Ctrl-C in the terminal will kill the serial port viewer, but not the program itself - use the brick buttons for that. When abruptly closed, the brick may crash - you will have to reboot the brick to play or upload other programs.
 * Use endprogram() so that the serial reader exits properly.
