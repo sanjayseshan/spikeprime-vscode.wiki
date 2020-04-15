@@ -24,4 +24,4 @@ Use the Adafruit tool <a href="https://learn.adafruit.com/micropython-basics-loa
 ~~~
 sudo pip3 install adafruit-ampy
 ~~~
-You will have to reboot the brick afterwards as it disables the navigation ui.
+You will have to reboot the brick afterwards as it disables the navigation ui in REPL mode.
