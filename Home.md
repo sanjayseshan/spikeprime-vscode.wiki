@@ -17,3 +17,11 @@ Here are some sample code: https://github.com/sanjayseshan/spikeprime-samples
 ## Installation
 
 See the install instructions for your operating system in the page navigation panel.
+
+## Viewing/Downloading programs from the brick
+
+Use the Adafruit tool <a href="https://learn.adafruit.com/micropython-basics-load-files-and-run-code/overview">ampy</a> to navigate the brick's files and download. You can even download scratch programs converted to python from it.
+~~~
+sudo pip3 install adafruit-ampy
+~~~
+You will have to reboot the brick afterwards as it disables the navigation ui.
