@@ -113,7 +113,7 @@ You can define images:
 ~~~
 image = hub.Image("90004\n06090\n00900\n09090\n90009")
 or
-image = hub.Image('90009:90009:99999:09990:00900')
+image = hub.Image('90009:90009:99999:09640:00900')
 ~~~
 
 The \n are separators by line. Each number is for each pixel/block on the screen. Each number, 0-9, represents the brightness of that pixel.
