@@ -116,7 +116,7 @@ or
 image = hub.Image('90009:90009:99999:09640:00900')
 ~~~
 
-The \n are separators by line. Each number is for each pixel/block on the screen. Each number, 0-9, represents the brightness of that pixel.
+The \n are separators by line. Each number is for each pixel/block on the screen. Each number, 0-9, sets the brightness of that pixel via pwm.
 
 ***
 
