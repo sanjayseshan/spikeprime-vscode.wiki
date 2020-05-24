@@ -30,3 +30,17 @@ def setup(rpc, system):
 
 * Use printsp(string) to print as it will help VS Code extrapolate the text from the serial messages. Use the Start SPIKE PRIME Program in VS Code to view print outs. Ctrl-C in the terminal will kill the serial port viewer, but not the program itself - use the brick buttons for that. When abruptly closed, the brick's navigation ui may crash - you will have to reboot the brick to play or upload other programs.
 * Use endprogram() so that the serial reader exits properly.
+
+
+### Importing functions from another program
+Write the functions in another program just as you would for regular python. Install ampy on your computer to transfer files to an arbitrary place on the hub:
+~~~
+pip3 install adafruit-ampy
+~~~
+In a command prompt/terminal in the proper directory, upload the your file to the root folder (not projects). E.g.
+~~~
+ampy -p COM7 put spike.py /spike.py
+or
+ampy -p /dev/ttyACM0 put spike.py /spike.py
+~~~
+Then in your program, you can use `import spike` and access any functions as you would regularly. Note that after using ampy, you will have to reboot the brick to download any programs or access the UI.
