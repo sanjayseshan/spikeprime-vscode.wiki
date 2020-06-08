@@ -27,4 +27,4 @@ sudo pip3 install adafruit-ampy
 You will have to reboot the brick afterwards as it disables the navigation ui in REPL mode.
 
 ## Connecting to the hub's Micropython prompt
-See http://primelessons.org/lessons/MicroPythonIntro.pdf
+See http://primelessons.org/translations/en/lessons/MicroPythonIntro.pdf
