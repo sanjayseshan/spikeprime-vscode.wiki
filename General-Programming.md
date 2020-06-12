@@ -39,8 +39,8 @@ pip3 install adafruit-ampy
 ~~~
 In a command prompt/terminal in the proper directory, upload the your file to the root folder (not projects). E.g.
 ~~~
-ampy -p COM7 put spike.py /spike.py
+ampy -p COM7 put spikelib.py /spikelib.py
 or
-ampy -p /dev/ttyACM0 put spike.py /spike.py
+ampy -p /dev/ttyACM0 put spikelib.py /spikelib.py
 ~~~
-Then in your program, you can use `import spike` and access any functions as you would regularly. Note that after using ampy, you will have to reboot the brick to download any programs or access the UI.
+Then in your program, you can use `import spikelib` and access any functions as you would regularly. Note that after using ampy, you will have to reboot the brick to download any programs or access the UI.
