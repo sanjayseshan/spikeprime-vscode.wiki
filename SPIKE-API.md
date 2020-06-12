@@ -1,4 +1,4 @@
-The Spike api via `import spike` is the new api used in the official software. To use this, uploaded programs need to be labelled as `python`. To do so, a modified version of the uploader is needed: https://raw.githubusercontent.com/sanjayseshan/spikeprime-tools/master/spiketools/spikejsonrpcapispike.py
+The SPIKE api via `import spike` is the new api used in the official software. To use this, uploaded programs need to be labelled as `python`. To do so, a modified version of the uploader is needed: https://raw.githubusercontent.com/sanjayseshan/spikeprime-tools/master/spiketools/spikejsonrpcapispike.py
 
 Replace `C:\spiketools\spikejsonrpc.py` or `~/spiketools/spikejsonrpc.py` with this file to use the new api style. Remember to rename the file.
 
