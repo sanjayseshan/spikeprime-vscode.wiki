@@ -1,4 +1,4 @@
-The hub requires the use of the LEGO VM to run python programs. The general structure of a program is as follows:
+The hub requires the use of the LEGO VM to run python programs. The general structure of a program is as follows (this does not apply for the new spike api):
 
 ~~~
 import hub
