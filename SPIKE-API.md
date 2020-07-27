@@ -4,7 +4,7 @@ Replace `C:\spiketools\spikejsonrpc.py` or `~/spiketools/spikejsonrpc.py` with t
 
 This is the new recommended API. 
 
-Get the API docs from the official software (if you are using linux, it will run somewhat via wine) or see below (intellisense).
+Get the API docs from the official software (if you are using linux, it will run somewhat via wine) or http://sanjay.seshan.org/spikeprime-tools/spike.html.
 
 Here is a sample program:
 ~~~
