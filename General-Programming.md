@@ -1,5 +1,7 @@
 The hub requires the use of the LEGO VM to run python programs. The general structure of a program is as follows (this does not apply for the new spike api):
 
+If you are running a firmware newer than ~August 2020, you must follow the instructions in https://github.com/sanjayseshan/spikeprime-vscode/wiki/SPIKE-API instead.
+
 ~~~
 import hub
 from runtime import VirtualMachine
