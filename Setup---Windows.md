@@ -22,3 +22,6 @@ Tested on Windows 10.
 If it takes longer than ~30 seconds, try cancelling the command using Ctrl-C a couple times in the terminal window below and try again. If it continues to not work or give an error, you might have the wrong serial port, your firmware is outdated, or you have a SPIKE PRIME software window open.
 
 You can try the other commands in the list as needed. Note that you have to set your default terminal to Command Prompt (cmd.exe) to use "Start program" feature. See https://stackoverflow.com/questions/44435697/vscode-change-default-terminal for instructions.
+
+If you are running a firmware newer than ~August 2020, you must follow the instructions in https://github.com/sanjayseshan/spikeprime-vscode/wiki/SPIKE-API instead. This should apply to the new MINDSTORMS also.
+
