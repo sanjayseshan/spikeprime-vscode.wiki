@@ -10,7 +10,7 @@ If you discover anything that I am missing, please open a Github issue so that i
 
 `function hub.battery.info()` (json) --> Displays info about the battery
 
-`hub.battery.capacity_left()` (float?) --> Returns battery capacity
+`hub.battery.capacity_left()` (int?) --> Returns battery capacity as pct
 
 ***
 
