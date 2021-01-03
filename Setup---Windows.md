@@ -1,4 +1,4 @@
-Tested on Windows 10.
+Tested on Windows 10. Should work on Windows 7 also if the proper SPIKE/pyboard drivers are installed.
 ## Installation
 1) Download the latest VS Code (currently 1.44.0) from https://code.visualstudio.com/ and install it. The default options will work.
 2) Go to Control Panel and uninstall all exising versions of Python if needed
