@@ -8,9 +8,9 @@ If you discover anything that I am missing, please open a Github issue so that i
 
 `hub.battery`
 
-`function hub.battery.info()` (json?)
+`function hub.battery.info()` (json) --> Displays info about the battery
 
-**Displays info about the battery**
+`hub.battery.capacity_left()` (float?) --> Returns battery capacity
 
 ***
 
