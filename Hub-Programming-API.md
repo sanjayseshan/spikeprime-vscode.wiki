@@ -184,3 +184,15 @@ The first entry ranges from 0-10 and appears to be the pressure in Newtons. The 
 Ultrasonic sensor:
 
 `hub.port.F.device.get()` --> returns integer array [distance (cm)] with a single entry (distance in cm)
+
+***
+```
+import ubluetooth
+```
+Standard micropython bluetooth library available as of the SPIKE firmware 3.0.1. Usage?
+
+*** 
+```
+import uasyncio
+```
+Micropython asyncio.core available in old firmware. Parts still remain in the hub? Usage? 
